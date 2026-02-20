@@ -59,7 +59,7 @@ Start the application using:
 python app.py
 ```
 
-Then open the app in your browser (e.g., [http://localhost:5000](http://localhost:5000) if it’s a Flask app — adjust based on your framework).
+Then open the app in your browser (e.g., [http://localhost:5000](http://localhost:5000)
 
 ---
 
@@ -72,7 +72,7 @@ Then open the app in your browser (e.g., [http://localhost:5000](http://localhos
 ## 🛠️ Technologies Used
 
 • Python
-• (Optionally) Flask or Streamlit for the web UI
+• Streamlit for the web UI
 • AI/ML recommendation logic
 
 ---
